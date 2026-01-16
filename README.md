@@ -18,7 +18,7 @@
 
 
 
-[Click here to view live project](https://multii-page-react-app.netlify.app/users)
+[Click here to view live project](https://multii-page-react-app.netlify.app/)
 
 
 
