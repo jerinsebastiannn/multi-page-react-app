@@ -1,0 +1,160 @@
+.page-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+
+.page-container h1 {
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+  font-size: 2.5rem;
+}
+
+.page-container p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.intro-text {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-block;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background-color: #3498db;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn-secondary {
+  background-color: #27ae60;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #229954;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.features-list {
+  background-color: #ecf0f1;
+  padding: 2rem;
+  border-radius: 4px;
+  margin: 1.5rem 0;
+}
+
+.features-list li {
+  margin-bottom: 1rem;
+  color: #2c3e50;
+}
+
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.user-card {
+  background-color: #fff;
+  border: 2px solid #ecf0f1;
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #2c3e50;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.user-card:hover {
+  border-color: #3498db;
+  box-shadow: 0 4px 12px rgba(52, 152, 219, 0.2);
+  transform: translateY(-4px);
+}
+
+.user-card h3 {
+  margin-top: 0;
+  color: #3498db;
+}
+
+.user-card p {
+  margin-bottom: 0;
+  color: #7f8c8d;
+}
+
+.user-detail {
+  background-color: #fff;
+  border: 2px solid #ecf0f1;
+  padding: 2rem;
+  border-radius: 8px;
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+.detail-info p {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #ecf0f1;
+  margin: 1rem 0;
+}
+
+.detail-info strong {
+  color: #3498db;
+  display: inline-block;
+  width: 100px;
+}
+
+@media (max-width: 768px) {
+  .page-container {
+    padding: 1rem;
+    margin: 1.5rem auto;
+  }
+
+  .page-container h1 {
+    font-size: 1.8rem;
+  }
+
+  .users-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
